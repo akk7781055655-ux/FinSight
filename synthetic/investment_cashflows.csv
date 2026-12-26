@@ -1,0 +1,7 @@
+project,year,cash_flow_inr,discount_rate,dataset
+Demo Project Alpha,0,-100000,0.10,synthetic
+Demo Project Alpha,1,60000,0.10,synthetic
+Demo Project Alpha,2,72000,0.10,synthetic
+Demo Project Beta,0,-100000,0.10,synthetic
+Demo Project Beta,1,40000,0.10,synthetic
+Demo Project Beta,2,50000,0.10,synthetic

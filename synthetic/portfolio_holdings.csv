@@ -1,0 +1,4 @@
+asset_id,asset_name,quantity,purchase_price_inr,current_price_inr,dataset
+DEMO_A,FinSight Demo A,100,200,225,synthetic
+DEMO_B,FinSight Demo B,200,100,110,synthetic
+DEMO_C,FinSight Demo C,100,100,90,synthetic

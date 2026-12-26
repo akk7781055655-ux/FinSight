@@ -1,0 +1,39 @@
+section,item,metric,expected,dataset
+ratios,2026,gross_margin_pct,40,synthetic
+ratios,2026,operating_margin_pct,20,synthetic
+ratios,2026,net_margin_pct,13.5,synthetic
+ratios,2026,current_x,2,synthetic
+ratios,2026,quick_x,1.5,synthetic
+ratios,2026,debt_equity_x,0.5,synthetic
+ratios,2026,coverage_x,10,synthetic
+ratios,2026,roe_pct,22.5,synthetic
+ratios,2026,roa_pct,13.5,synthetic
+ratios,2026,eps_inr,20.25,synthetic
+ratios,2026,pe_x,11.11,synthetic
+ratios,2026,sales_growth_pct,25,synthetic
+dcf,FinSight Demo A,forecast_pv_lakh,300,synthetic
+dcf,FinSight Demo A,terminal_lakh,1697.025,synthetic
+dcf,FinSight Demo A,terminal_pv_lakh,1275,synthetic
+dcf,FinSight Demo A,enterprise_lakh,1575,synthetic
+dcf,FinSight Demo A,net_debt_lakh,325,synthetic
+dcf,FinSight Demo A,equity_lakh,1250,synthetic
+dcf,FinSight Demo A,per_share_inr,125,synthetic
+project,Demo Project Alpha,npv_inr,14049.59,synthetic
+project,Demo Project Alpha,irr_pct,20,synthetic
+project,Demo Project Beta,npv_inr,-22314.05,synthetic
+project,Demo Project Beta,irr_pct,-6.52,synthetic
+holdings,TOTAL,cost_inr,50000,synthetic
+holdings,TOTAL,value_inr,53500,synthetic
+holdings,TOTAL,profit_inr,3500,synthetic
+holdings,TOTAL,return_pct,7,synthetic
+holdings,DEMO_A,weight_pct,42.06,synthetic
+holdings,DEMO_A,return_pct,12.5,synthetic
+holdings,DEMO_B,return_pct,10,synthetic
+holdings,DEMO_C,return_pct,-10,synthetic
+monthly,2026-01,return_pct,2.8,synthetic
+monthly,2026-02,return_pct,0.2,synthetic
+monthly,2026-03,return_pct,2.6,synthetic
+monthly,2026-04,return_pct,1.2,synthetic
+monthly,2026-05,return_pct,0.6,synthetic
+monthly,2026-06,return_pct,4,synthetic
+monthly,summary,mean_pct,1.9,synthetic

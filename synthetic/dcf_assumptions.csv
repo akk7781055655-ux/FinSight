@@ -1,0 +1,6 @@
+parameter,value,unit,dataset
+WACC,0.10,decimal,synthetic
+Terminal_Growth_Rate,0.02,decimal,synthetic
+Total_Debt,450,INR_lakhs,synthetic
+Cash,125,INR_lakhs,synthetic
+Shares_Outstanding,1000000,shares,synthetic

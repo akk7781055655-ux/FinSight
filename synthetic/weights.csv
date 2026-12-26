@@ -1,0 +1,4 @@
+asset_id,weight,dataset
+DEMO_A,0.4,synthetic
+DEMO_B,0.4,synthetic
+DEMO_C,0.2,synthetic

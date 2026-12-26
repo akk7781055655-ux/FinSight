@@ -1,0 +1,4 @@
+company,year,revenue,cogs,ebit,interest_expense,tax,net_income,current_assets,inventory,cash,current_liabilities,total_assets,total_liabilities,total_debt,equity,shares_outstanding,share_price_inr,dataset
+FinSight Demo A,2024,1000,600,200,20,45,135,400,100,80,200,1000,400,300,600,1000000,150,synthetic
+FinSight Demo A,2025,1200,720,240,24,54,162,480,120,100,240,1200,480,360,720,1000000,180,synthetic
+FinSight Demo A,2026,1500,900,300,30,67.5,202.5,600,150,125,300,1500,600,450,900,1000000,225,synthetic
